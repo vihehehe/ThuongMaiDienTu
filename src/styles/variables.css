@@ -1,0 +1,64 @@
+/* variables.css */
+:root {
+  /* Color Palette - Dark & Luxurious Tech Theme */
+  --bg-primary: #07070f;
+  --bg-secondary: #0e0e1b;
+  --bg-tertiary: #17172e;
+  
+  --accent-primary: #0071e3; /* Apple blue */
+  --accent-primary-glow: rgba(0, 113, 227, 0.4);
+  --accent-secondary: #862e9c; /* Purple */
+  --accent-secondary-glow: rgba(134, 46, 156, 0.3);
+  --accent-success: #12b886; /* Emerald/Teal */
+  --accent-warning: #fcc419;
+  --accent-danger: #fa5252;
+  
+  --text-primary: #f8f9fa;
+  --text-secondary: #adb5bd;
+  --text-muted: #868e96;
+  
+  /* Glassmorphism Styles */
+  --glass-bg: rgba(14, 14, 27, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.03);
+  --glass-shadow: rgba(0, 0, 0, 0.5);
+  
+  /* Layout Metrics */
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+  
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  
+  --max-width: 1400px;
+  --header-height: 80px;
+}
+
+/* Light Theme overrides if toggled */
+[data-theme="light"] {
+  --bg-primary: #f5f5f7;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #e8e8ed;
+  
+  --accent-primary: #0071e3;
+  --accent-primary-glow: rgba(0, 113, 227, 0.2);
+  --accent-secondary: #9c36b5;
+  --accent-secondary-glow: rgba(156, 54, 181, 0.15);
+  --accent-success: #0ca678;
+  --accent-warning: #f59f00;
+  --accent-danger: #f03e3e;
+  
+  --text-primary: #1d1d1f;
+  --text-secondary: #86868b;
+  --text-muted: #a1a1a6;
+  
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.5);
+  --glass-shadow: rgba(0, 0, 0, 0.05);
+}
